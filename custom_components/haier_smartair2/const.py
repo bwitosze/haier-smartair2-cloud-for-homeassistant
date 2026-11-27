@@ -34,7 +34,7 @@ CONF_CLIENT_ID = "client_id"  # per-installation gateway client id (generated)
 
 # --- cloud REST (login) ---
 LOGIN_HOST = "uhome.haieriot.net"
-LOGIN_PORT = 7263
+LOGIN_PORT = 443
 APP_KEY = "c403cbfc780dd8a0ab68784bb6d3023b"
 APP_ID = "MB-HKQHWBB-0001"
 APP_VERSION = "3.2.1"
